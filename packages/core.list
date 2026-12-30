@@ -22,7 +22,7 @@ pipewire-jack
 pipewire-v4l2
 pipewire-x11-bell
 pipewire-zeroconf
-yavalinux-system-git
+yavaos-system-git
 alci-calamares
-ainyava-calamares-git
-ainyava-app-configs-git
+yavaos-calamares-git
+yavaos-app-configs-git
