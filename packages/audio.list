@@ -1,0 +1,12 @@
+alsa-firmware
+alsa-lib
+alsa-topology-conf
+alsa-ucm-conf
+alsa-plugins
+gst-libav
+gst-plugins-bad
+gst-plugins-base
+gst-plugins-good
+gst-plugins-ugly
+gstreamer
+libdvdcss

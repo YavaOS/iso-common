@@ -1,0 +1,28 @@
+# bash
+dialog
+dnsutils
+linux-lts-headers
+base-devel
+i2c-tools
+libffi
+dkms
+expect
+gnupg
+logrotate
+ntp
+# wd719x-firmware
+wget
+curl
+libyaml
+yaml-cpp
+pipewire
+pipewire-alsa
+pipewire-audio
+pipewire-jack
+pipewire-v4l2
+pipewire-x11-bell
+pipewire-zeroconf
+yavalinux-system-git
+alci-calamares
+ainyava-calamares-git
+ainyava-app-configs-git

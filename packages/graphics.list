@@ -1,0 +1,6 @@
+xorg-server
+xorg-apps
+xorg-xinit
+xf86-input-elographics
+xf86-input-libinput
+mesa
