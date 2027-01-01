@@ -8,3 +8,6 @@ docker-buildx
 docker-compose
 kubectl
 android-tools
+
+# AUR
+dbx-bin

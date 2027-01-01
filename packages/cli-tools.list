@@ -18,3 +18,6 @@ w3m
 mlocate
 cowsay
 btop
+
+# AUR
+yay-bin

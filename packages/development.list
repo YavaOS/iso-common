@@ -3,7 +3,6 @@ gcc
 cmake
 neovim
 # ruby
-# visual-studio-code-bin
 go
 rust
 python
@@ -12,3 +11,6 @@ nodejs
 npm
 jre-openjdk
 sublime-text-4
+
+# AUR
+visual-studio-code-bin
