@@ -2,3 +2,9 @@
 # android-sdk-platform-tools
 pyenv
 nvm
+librdkafka
+docker
+docker-buildx
+docker-compose
+kubectl
+android-tools

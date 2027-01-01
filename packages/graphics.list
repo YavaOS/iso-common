@@ -4,3 +4,5 @@ xorg-xinit
 xf86-input-elographics
 xf86-input-libinput
 mesa
+nvidia-open
+nvidia-utils
